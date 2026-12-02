@@ -47,7 +47,7 @@ const init = function () {
     footerGoToTopBtnListen();
     scrollToContact();
     projectPageNavItemsListen();
-    projectPageScreenLockInit();
+    // projectPageScreenLockInit();
     studio783log();
 };
 

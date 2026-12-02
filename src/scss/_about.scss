@@ -95,7 +95,9 @@
 
 .opis-ogolny {
   display: flex;
-  margin-bottom: 25vh;
+  margin: 0 auto 25vh;
+  padding: 0 10%;
+  max-width: 1200px;
   @include respond-width($w-s){
     display: block;
     margin-bottom: 15vh;
