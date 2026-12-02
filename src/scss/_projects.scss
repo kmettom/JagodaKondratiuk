@@ -122,7 +122,9 @@
 }
 
 .projects-main {
-  margin-bottom: 225px;
+  margin: 0 auto 225px;
+  //margin-bottom: 225px;
+  max-width: 1200px;
   @include respond-width($w-m) {
     margin-bottom: 350px;
   }
